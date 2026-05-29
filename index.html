@@ -1,0 +1,345 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Autoescuela Alma Motoescuela | Escuela de Manejo en San Justo</title>
+<meta content="¿Querés aprender a manejar? En Autoescuela Alma Motoescuela te ofrecemos clases de auto y moto en San Justo con instructores profesionales. ¡Sacá tu licencia!" name="description">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#eeedf2",
+                    "surface-tint": "#3a5f94",
+                    "on-tertiary-container": "#ff6c63",
+                    "outline-variant": "#c3c6d1",
+                    "primary-container": "#003366",
+                    "surface-dim": "#dad9de",
+                    "on-tertiary-fixed-variant": "#930010",
+                    "on-secondary-fixed": "#261a00",
+                    "primary": "#001e40",
+                    "primary-fixed-dim": "#a7c8ff",
+                    "surface-container-highest": "#e2e2e7",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#6f5100",
+                    "on-primary-fixed": "#001b3c",
+                    "primary-fixed": "#d5e3ff",
+                    "tertiary-fixed-dim": "#ffb3ac",
+                    "surface": "#f9f9fe",
+                    "on-primary-fixed-variant": "#1f477b",
+                    "surface-container-high": "#e8e8ed",
+                    "error-container": "#ffdad6",
+                    "inverse-on-surface": "#f1f0f5",
+                    "inverse-primary": "#a7c8ff",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#f8bd2a",
+                    "on-primary-container": "#799dd6",
+                    "surface-container-low": "#f4f3f8",
+                    "on-secondary-fixed-variant": "#5c4300",
+                    "on-secondary": "#ffffff",
+                    "secondary": "#795900",
+                    "on-surface": "#1a1c1f",
+                    "on-tertiary-fixed": "#410003",
+                    "outline": "#737780",
+                    "surface-bright": "#f9f9fe",
+                    "secondary-container": "#fec330",
+                    "tertiary-container": "#6e0009",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#ffdfa0",
+                    "surface-variant": "#e2e2e7",
+                    "on-surface-variant": "#43474f",
+                    "tertiary-fixed": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2f3034",
+                    "background": "#f9f9fe",
+                    "on-background": "#1a1c1f",
+                    "tertiary": "#460003",
+                    "on-primary": "#ffffff",
+                    "whatsapp-green": "#2E7D32"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1200px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "headline-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .whatsapp-fab:hover .whatsapp-label {
+            max-width: 200px;
+            padding: 0 1rem;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest sticky top-0 z-50 w-full border-b border-outline-variant shadow-sm transition-all duration-300 ease-in-out">
+<nav class="flex justify-between items-center h-16 px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary">
+                Alma Motoescuela
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary font-body-md text-body-md transition-all duration-300" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#resenas">Reseñas</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#ubicacion">Ubicación</a>
+<a class="px-6 py-2 rounded-lg font-label-lg text-label-lg hover:bg-primary hover:text-white transition-all bg-primary text-white" href="https://wa.me/5491158563846" target="_blank">Contactar</a>
+</div>
+<button class="md:hidden text-primary" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+<!-- Mobile Menu -->
+<div class="hidden md:hidden bg-surface-container-lowest border-b border-outline-variant px-margin-mobile py-4 flex flex-col gap-4" id="mobile-menu">
+<a class="text-primary font-bold" href="#inicio">Inicio</a>
+<a class="text-on-surface-variant" href="#nosotros">Nosotros</a>
+<a class="text-on-surface-variant" href="#servicios">Servicios</a>
+<a class="text-on-surface-variant" href="#resenas">Reseñas</a>
+<a class="text-on-surface-variant" href="#ubicacion">Ubicación</a>
+<a class="bg-whatsapp-green text-white px-6 py-2 rounded-lg text-center font-bold" href="https://wa.me/5491158563846">WhatsApp</a>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center overflow-hidden" id="inicio">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-primary/40 z-10"></div>
+<img alt="Autoescuela Alma Motoescuela Hero" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACacXZazha9Appbizgm93qW49NyzS7ZYOat-vjt-4lHmTDPx1fr-U5d0spFC6ftQFNrDPXvsZmSJRBbHhHC5K7T3iYrRnhL0IcXa5sPWeBqyHdDDpsVdhOmHrOJYHJjUF1Pn6K53MAFQUGdGjXWWTRnfw7eL5jLG8fdis7apMrV8ME9B2PxlDaE8DHaZZQ5wJZ7xTtfttJyae5ZKReUpargwmf3YKCvaa4Ps0NeiMI9dyuUukroubUzL36fnKXpkqxvXAJGxfqd5w">
+</div>
+<div class="relative z-20 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-20">
+<div class="max-w-2xl text-white">
+<h1 class="font-headline-xl text-headline-xl mb-6 md:text-headline-xl sm:text-headline-lg-mobile">
+                    Aprende a Manejar con Confianza y Seguridad en San Justo
+                </h1>
+<p class="font-body-lg text-body-lg mb-10 opacity-90">
+                    Clases de auto y moto con instructores profesionales dedicados a tu aprendizaje paso a paso. Transformamos el miedo en destreza vial.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex items-center justify-center gap-2 bg-secondary-container text-on-secondary-fixed font-bold py-4 px-8 rounded-lg shadow-lg hover:scale-105 transition-transform min-h-[56px]" href="https://wa.me/5491158563846" target="_blank">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                        WhatsApp: 011 5856-3846
+                    </a>
+<a class="flex items-center justify-center border-2 border-white text-white font-bold py-4 px-8 rounded-lg hover:bg-white/10 transition-colors min-h-[56px]" href="#nosotros">
+                        Saber más
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-20 bg-surface-container-lowest" id="nosotros">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-6">
+<div class="inline-block px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant rounded-full text-label-lg font-label-lg">Sobre Nosotros</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Formando conductores responsables en San Justo</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        En <span class="font-bold text-primary">Alma Motoescuela</span>, nuestra misión trasciende la enseñanza técnica. Nos dedicamos a formar conductores que dominen las calles con seguridad y responsabilidad. 
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Nuestra metodología se basa en la <span class="font-bold">paciencia extrema</span> y la enseñanza personalizada. Entendemos que cada alumno tiene su ritmo, y nuestros instructores están capacitados para brindar un ambiente de calma, ideal para quienes enfrentan el volante por primera vez o desean perfeccionar su técnica en moto.
+                    </p>
+</div>
+<div class="relative rounded-2xl overflow-hidden shadow-2xl aspect-square bg-primary-container flex items-center justify-center text-white p-12">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary-container/20 rounded-full -mr-16 -mt-16"></div>
+<div class="absolute bottom-0 left-0 w-48 h-48 bg-secondary-container/10 rounded-full -ml-24 -mb-24"></div>
+<div class="text-center">
+<span class="material-symbols-outlined text-[80px] mb-6" style="font-variation-settings: 'wght' 200;">verified_user</span>
+<h3 class="font-headline-md text-headline-md mb-2">Compromiso Alma</h3>
+<p class="opacity-80">Instructores matriculados y vehículos adaptados para tu seguridad.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-20 bg-surface-container-low" id="servicios">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Nuestros Servicios</h2>
+<div class="h-1 w-24 bg-secondary-container mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter"><div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 flex flex-col items-center text-center group hover:shadow-xl transition-shadow"><div class="w-16 h-16 bg-primary-container text-white rounded-full flex items-center justify-center mb-6"><span class="material-symbols-outlined text-[32px]">directions_car</span></div><h3 class="font-headline-md text-headline-md text-primary mb-2">Auto-Camioneta</h3><p class="text-on-surface-variant mb-4">Clases personalizadas para vehículos particulares.</p><div class="mt-auto flex items-center gap-2 text-primary font-bold"><span class="material-symbols-outlined">check_circle</span><span class="text-label-lg">Perdé el miedo</span></div></div><div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 flex flex-col items-center text-center group hover:shadow-xl transition-shadow"><div class="w-16 h-16 bg-primary-container text-white rounded-full flex items-center justify-center mb-6"><span class="material-symbols-outlined text-[32px]">motorcycle</span></div><h3 class="font-headline-md text-headline-md text-primary mb-2">Moto</h3><p class="text-on-surface-variant mb-4">Dominio total en pista y tránsito real.</p><div class="mt-auto flex items-center gap-2 text-primary font-bold"><span class="material-symbols-outlined">check_circle</span><span class="text-label-lg">Seguridad total</span></div></div><div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 flex flex-col items-center text-center group hover:shadow-xl transition-shadow"><div class="w-16 h-16 bg-primary-container text-white rounded-full flex items-center justify-center mb-6"><span class="material-symbols-outlined text-[32px]">local_shipping</span></div><h3 class="font-headline-md text-headline-md text-primary mb-2">Camión y Trailer</h3><p class="text-on-surface-variant mb-4">Especialización en vehículos de carga y maniobras con trailer.</p><div class="mt-auto flex items-center gap-2 text-primary font-bold"><span class="material-symbols-outlined">check_circle</span><span class="text-label-lg">Salida laboral</span></div></div><div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 flex flex-col items-center text-center group hover:shadow-xl transition-shadow"><div class="w-16 h-16 bg-primary-container text-white rounded-full flex items-center justify-center mb-6"><span class="material-symbols-outlined text-[32px]">directions_bus</span></div><h3 class="font-headline-md text-headline-md text-primary mb-2">Colectivo</h3><p class="text-on-surface-variant mb-4">Capacitación para transporte de pasajeros profesional.</p><div class="mt-auto flex items-center gap-2 text-primary font-bold"><span class="material-symbols-outlined">check_circle</span><span class="text-label-lg">Licencia profesional</span></div></div></div>
+</div>
+</section>
+<!-- Benefits Section -->
+<section class="py-20 bg-primary text-white">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-[48px] text-secondary-container">favorite</span>
+<h3 class="font-headline-md text-headline-md">Paciencia Extrema</h3>
+<p class="opacity-80">Instructores especializados en alumnos con nervios o miedos iniciales.</p>
+</div>
+<div class="space-y-4">
+<span class="material-symbols-outlined text-[48px] text-secondary-container">schedule</span>
+<h3 class="font-headline-md text-headline-md">Horarios Flexibles</h3>
+<p class="opacity-80">Nos adaptamos a tu rutina, ofreciendo clases de lunes a sábados.</p>
+</div>
+<div class="space-y-4">
+<span class="material-symbols-outlined text-[48px] text-secondary-container">settings_input_component</span>
+<h3 class="font-headline-md text-headline-md">Doble Comando</h3>
+<p class="opacity-80">Vehículos equipados para que el instructor mantenga el control total si es necesario.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="py-20 bg-surface-container-lowest" id="resenas">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Lo que dicen nuestros alumnos</h2>
+<div class="h-1 w-24 bg-secondary-container mx-auto"></div>
+</div>
+<div class="flex flex-col items-center gap-8"><div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full"><div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow"><div class="flex text-secondary-container mb-4"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span></div><p class="font-body-md text-on-surface-variant mb-6 italic text-lg leading-relaxed">"Excelente experiencia. Los instructores tienen una paciencia increíble, ideal para quienes tenemos miedo de salir al tránsito."</p><div class="font-bold text-primary">— Juan Pérez</div></div><div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow"><div class="flex text-secondary-container mb-4"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span></div><p class="font-body-md text-on-surface-variant mb-6 italic text-lg leading-relaxed">"Aprendí a manejar moto desde cero. La seguridad y confianza que te brindan es total. Muy profesionales."</p><div class="font-bold text-primary">— María García</div></div><div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow"><div class="flex text-secondary-container mb-4"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span></div><p class="font-body-md text-on-surface-variant mb-6 italic text-lg leading-relaxed">"Súper recomendados. Clases claras, vehículos modernos y horarios flexibles. Pude sacar mi licencia sin problemas."</p><div class="font-bold text-primary">— Ricardo López</div></div></div></div>
+</div>
+</section>
+<!-- Location Section -->
+<section class="py-20 bg-surface-container-low" id="ubicacion">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Ubicación</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[32px]">location_on</span>
+<div>
+<p class="font-headline-md text-headline-md text-on-surface">Perú 2386</p>
+<p class="text-on-surface-variant">San Justo, Buenos Aires, Argentina.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-[32px]">area_chart</span>
+<div>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                                    Brindamos cobertura en <span class="font-bold">San Justo</span> y alrededores (La Matanza, Zona Oeste).
+                                </p>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:underline" href="https://maps.google.com/?q=Perú+2386+San+Justo" target="_blank">
+                            Cómo llegar
+                            <span class="material-symbols-outlined">open_in_new</span>
+</a>
+</div>
+</div>
+<div class="rounded-2xl overflow-hidden h-[400px] shadow-lg border border-outline-variant">
+<iframe class="w-full h-full border-0" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.258169123891!2d-58.5574577!3d-34.6734182!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc7d1887e221d%3A0x6b3b24f5c531405e!2zUGVyw7ogMjM4NiwgQjE3NTQgU2FuIEp1c3RvLCBQcm92aW5jaWEgZGUgQnVlbm9zIEFpcmVzLCBBcmdlbnRpbmE!5e0!3m2!1ses!2sar!4v1715634567890!5m2!1ses!2sar" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Hours Section -->
+<section class="py-20 bg-surface-container-lowest border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-10">¿Listo para empezar?</h2>
+<div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+<div class="bg-surface-container rounded-2xl p-8 border border-outline-variant">
+<h3 class="font-headline-md text-headline-md mb-6 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-whatsapp-green">schedule</span>
+                        Horarios de Atención
+                    </h3>
+<div class="space-y-3 font-body-lg">
+<div class="flex justify-between border-b border-outline-variant pb-2">
+<span class="">Lunes a Viernes</span>
+<span class="font-bold">08:00 - 20:00</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant pb-2">
+<span class="">Sábados</span>
+<span class="font-bold">08:00 - 16:00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span class="">Domingos</span>
+<span class="">Cerrado</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-center items-center gap-6">
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Consultanos cualquier duda por WhatsApp, te respondemos al instante dentro de nuestros horarios.
+                    </p>
+<a class="w-full bg-whatsapp-green text-white font-bold py-6 px-8 rounded-2xl shadow-xl flex items-center justify-center gap-3 text-xl hover:scale-[1.02] transition-transform" href="https://wa.me/5491158563846" target="_blank">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">chat</span>
+                        Escribinos: 011 5856-3846
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- WhatsApp Floating Button -->
+<a class="whatsapp-fab fixed bottom-8 right-8 z-50 flex items-center bg-whatsapp-green text-white p-4 rounded-full shadow-2xl transition-all duration-300" href="https://wa.me/5491158563846" target="_blank">
+<span class="whatsapp-label overflow-hidden max-w-0 opacity-0 whitespace-nowrap transition-all duration-300 font-bold">Hablá con nosotros</span>
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-fixed w-full">
+<div class="flex flex-col md:flex-row justify-between items-center py-12 px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<div class="font-headline-md text-headline-md font-bold text-on-primary mb-2">
+                    Alma Motoescuela
+                </div>
+<p class="opacity-80">Profesionales en seguridad vial.</p>
+</div>
+<div class="flex gap-8 mb-8 md:mb-0">
+<a class="text-on-primary opacity-80 hover:opacity-100 transition-opacity" href="https://www.instagram.com/almaautoescuela/" target="_blank">Instagram</a>
+</div>
+<div class="text-center md:text-right text-label-lg opacity-70">
+                © Autoescuela Alma Motoescuela - San Justo. Todos los derechos reservados.
+            </div>
+</div>
+</footer>
+<script>
+        // Simple scroll effect for Header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2');
+                header.classList.remove('py-0');
+            } else {
+                header.classList.add('py-0');
+            }
+        });
+    </script>
+
+
+</body></html>
